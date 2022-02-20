@@ -12,7 +12,7 @@ Dziemianko Sebastian | HE201808 | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Le client est le frère de Quentin. Il est le fondateur d’une asbl sportive. Il aimerait avoir un site web non seulement vitrine, c’est à dire que l’on peut voir les différents coachs et sports donnés, mais aussi organisationnel, c’est à dire pouvoir avoir un compte, s’inscrire aux cours, voir les horaires, etc. Le client aimerait pouvoir aussi avoir un contrôle administratif sur ses cours, par exemple pouvoir voir qui participe à un de ses cours.
 
 ## Technologies choisies
 

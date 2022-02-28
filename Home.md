@@ -42,11 +42,11 @@ En plus de ces réunions le groupe profite également des heures consacrées à 
 
 
 # Outils utilisés
-Github: Push notre code, rectification, annulation
-Clockify: Gestionnaire de Temps
-Visual Studio: Logiciel de coding 
-Discord: Logiciel utilés lors des réunions 
-Webstorm: Logiciel de coding
+* [Github]: Push notre code, rectification, annulation
+* [Clockify]: Gestionnaire de Temps
+* [Visual Studio]: Logiciel de coding 
+* [Discord]: Logiciel utilés lors des réunions 
+* [Webstorm]: Logiciel de coding
 
 ## Git 
 

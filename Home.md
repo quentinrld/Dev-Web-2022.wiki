@@ -18,10 +18,9 @@ Le client aimerait pouvoir aussi avoir un contrôle administratif sur ses cours,
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
-
+* Backend : Javascript, node.js
+* Frontend : Vue, React
+* Database : MySQL
 ## Site du projet
 
 [Accès au site du projet](https://url_to_fill)
@@ -30,22 +29,28 @@ Le client aimerait pouvoir aussi avoir un contrôle administratif sur ses cours,
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/quentinrld/Dev-Web-2022/projects/1)
+* [Gestionnaire de temps](https://app.clockify.me/tracker)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+Notre groupe se réunit chaque semaine sur Discord, afin de convenir des tâches à effectuer, une révision de groupe des tâches déjà accomplies ainsi qu'une revue de nos objectifs.
+
+En plus de ces réunions le groupe profite également des heures consacrées à l'EPHEC pour discuter en face à face des éventuels problèmes et des solutions trouvées.
 
 
 # Outils utilisés
+Github: Push notre code, rectification, annulation
+Clockify: Gestionnaire de Temps
+Visual Studio: Logiciel de coding 
+Discord: Logiciel utilés lors des réunions 
+Webstorm: Logiciel de coding
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
-
+Git nous permet de push notre code afin de mettre à jour, progresser dans le projet ou même fixer des éventuels bugs.
 ## Gestionnaire de tâches
 
 [Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]

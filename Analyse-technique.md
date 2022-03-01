@@ -15,8 +15,11 @@ Nous allons privilégier l'utilisation de Node.
 Une des raisons est que Node.js nous permet une grande flexibilité en travaillant via React nous pourrons incorporer notre frontend sans problème.
 
 Il nous promet aussi une grande efficacité et rapidité d'exécution ainsi que la possiblité d'effectuer des tâches complexes, dynamiques grâce à ses fondements basés sur le Javascript.
-*Source : https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
-*Source : https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/What_is_JavaScript
+Source : 
+*https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
+*https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/What_is_JavaScript
+
+
 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]

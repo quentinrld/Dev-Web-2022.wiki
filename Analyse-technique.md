@@ -16,8 +16,8 @@ Une des raisons est que Node.js nous permet une grande flexibilité en travailla
 
 Il nous promet aussi une grande efficacité et rapidité d'exécution ainsi que la possiblité d'effectuer des tâches complexes, dynamiques grâce à ses fondements basés sur le Javascript.
 Source : 
-*1) :https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
-*2) :https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/What_is_JavaScript
+* 1) :https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
+* 2) :https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/What_is_JavaScript
 
 
 2. Organisation du code

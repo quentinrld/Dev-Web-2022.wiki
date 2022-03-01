@@ -10,14 +10,13 @@
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Nous allons privilégier l'utilisation de Node.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+Une des raisons est que Node.js nous permet une grande flexibilité en travaillant via React nous pourrons incorporer notre frontend sans problème.
 
+Il nous promet aussi une grande efficacité et rapidité d'exécution ainsi que la possiblité d'effectuer des tâches complexes, dynamiques grâce à ses fondements basés sur le Javascript.
+*Source : https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
+*Source : https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/What_is_JavaScript
 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]

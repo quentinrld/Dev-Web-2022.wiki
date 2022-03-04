@@ -9,10 +9,13 @@ C'est un étudiant en tant que professeur d'éducation physique ainsi que coach 
 3. Description du besoin : 
 Le site doit être représentatif des différentes activités proposé ainsi que de permettre au client de s'inscrire à certaine activités et d'en avoir les informations nécessaire, il doit également donner les information qu'une personne aurait besoin pour contacter directement les responsable.
 
-4. Objectif / valeur ajoutée du projet pour le client
+4. Objectif / valeur ajoutée du projet pour le client : 
+Créer un site web de zéro, le client n'ayant rien a l'heure actuelle ce site lui permettra de facilité ca gestion des activités et augmentera également ca communication sur ce que fais et propose son ASBL.  
 
 5. Contraintes : 
- l'accessibilité du site en tant qu'admin doit être simple car les responsable de l'ASBL ne sont pas familier avec le codage 
+* l'accessibilité du site en tant qu'admin doit être simple car les responsable de l'ASBL ne sont pas familier avec le codage 
+* le site doit être accessible pour tout le monde 
+* selon les accès qui sont donné au personne, le site change légèrement 
 
 # Contacts avec le client
 

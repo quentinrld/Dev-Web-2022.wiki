@@ -1,14 +1,18 @@
 # Description générale du projet
 
-1. Contexte
+1. Contexte : 
+Dans le cadre de la création d'une nouvelle ASBL sportive pour personne handicapée, son président souhaite avoir un site web pour pouvoir exposé ses activités et agrandir ses horizons.
 
-2. Présentation du client et de son domaine d'activité
+2. Présentation du client et de son domaine d'activité : 
+C'est un étudiant en tant que professeur d'éducation physique ainsi que coach sportif, sportif depuis très longtemps il a voulu permettre à tous d'accéder aux activités dans lesquels il prend du plaisir pour pouvoir le partager. 
 
-3. Description du besoin
+3. Description du besoin : 
+Le site doit être représentatif des différentes activités proposé ainsi que de permettre au client de s'inscrire à certaine activités et d'en avoir les informations nécessaire, il doit également donner les information qu'une personne aurait besoin pour contacter directement les responsable.
 
 4. Objectif / valeur ajoutée du projet pour le client
 
-5. Contraintes
+5. Contraintes : 
+ l'accessibilité du site en tant qu'admin doit être simple car les responsable de l'ASBL ne sont pas familier avec le codage 
 
 # Contacts avec le client
 

@@ -26,8 +26,7 @@ Il nous promet aussi une grande efficacité et rapidité d'exécution ainsi que 
 
 3. Diagramme de classes UML
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/UML%20ASBL.jpg
 
 4. Fonctionnement
 

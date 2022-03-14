@@ -45,7 +45,7 @@ Etant donné notre utilisation d'une base de donnée relationnelle pour pouvoir 
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
+https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/database%20asbl.jpg
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 

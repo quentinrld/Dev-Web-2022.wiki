@@ -16,12 +16,33 @@ Node JS
 
 1. Justification du choix 
 
+Le Node.js est un framework découlant de javascript pour la backend d'un site ou d'une application web.
+
 Nous allons privilégier l'utilisation de Node.
 
-Une des raisons est que Node.js nous permet une grande flexibilité en travaillant via React nous pourrons incorporer notre frontend sans problème.
+### Avantages :
 
-Il nous promet aussi une grande efficacité et rapidité d'exécution ainsi que la possiblité d'effectuer des tâches complexes, dynamiques grâce à ses fondements basés sur le Javascript.
-* Source : 
+* Une des raisons est que Node.js nous permet une grande flexibilité avec le frontend puisque c'est du javascript. On a donc besoin de moins de ressources et nous pouvons avoir une meilleur compréhension entre nous car le frontend et le backend seront basé sur du javascript.
+
+* Il nous promet aussi de bonnes performances et une bonne réactivité d'exécution. ainsi que la possibilité d'effectuer des tâches complexes, dynamiques grâce à ses fondements basés sur le Javascript.
+
+### Inconvénients :
+
+* Node.js fonctionne en single thread, ce qui signifie que si il y a un long calcul en cours cela bloque les autres demandes qui suivent.
+
+* Node.js découle de javascript et donc même si il peut communiquer avec le hardware, il n'est pas le plus performant dans ce domaine.
+
+## Comparatif : 
+
+### Python
+
+Python est un langage avec une syntaxe simple et facile à mettre en place rapidement. Seulement en terme de performances, ce n'est pas aussi réactif que le le Node.js. Python est aussi mieux pour le multi-threading mais dans le cadre de notre site, nous pouvons nous en passer puisque il n'y aura quasi aucun calcul complexe et tout se passera avec des requêtes simples.
+
+### PHP
+
+PHP est un langage qui a fait ses preuves et est très bien rôdé aujourd'hui. Seulement les fondements du PHP datent d'il y a longtemps et son fonctionnement est adapté aux standards d'aujourd'hui mais pas forcément conçu pour le développement actuel. C'est pourquoi Node.js est préférable car il a été pensé pour le fonctionnement de nos machines actuelles.
+
+**Source :**
 * :https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
 * :https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/What_is_JavaScript
 

@@ -38,9 +38,10 @@ https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/UML%20ASBL.jpg
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : MySQL
 
-1. Justification du choix 
+1. Justification du choix : 
+Etant donné notre utilisation d'une base de donnée relationnelle pour pouvoir relier les donnée utilisateur a leurs activités les base de donnée comme mongoDB ne fonctionne pas avec nos besoin 
 
 2. Diagrammes
 

@@ -8,7 +8,7 @@ Dans le serveur il y aura la base de données des informations utilisateurs et l
 
 Quand un utilisateur arrive sur le site web, tous les fichiers sont demandé par des requêtes serveurs et renvoyé sur le support que l'utilisateur utilise.
 
-Les utilisateurs n'ont pas un accès direct à la base de données sauf pour les super administrateurs qui eux ont accès à toutes les bases de données directement.
+Les utilisateurs n'ont pas un accès direct à la base de données sauf pour les super administrateurs qui eux ont accès à toutes les bases de données directement via des requêtes spécialement réservé aux responsables de l'asbl.
 
 # Backend
 

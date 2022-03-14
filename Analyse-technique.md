@@ -24,7 +24,7 @@ Nous allons privilégier l'utilisation de Node.
 
 * Une des raisons est que Node.js nous permet une grande flexibilité avec le frontend puisque c'est du javascript. On a donc besoin de moins de ressources et nous pouvons avoir une meilleur compréhension entre nous car le frontend et le backend seront basé sur la même type de syntaxe.
 
-* Il nous promet aussi de bonnes performances et une bonne réactivité d'exécution. ainsi que la possibilité d'effectuer des tâches complexes, dynamiques grâce à ses fondements basés sur le Javascript.
+* Il nous promet aussi de bonnes performances et une bonne réactivité d'exécution.
 
 ### Inconvénients :
 

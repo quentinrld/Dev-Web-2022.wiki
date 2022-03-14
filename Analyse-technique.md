@@ -43,8 +43,10 @@ Python est un langage avec une syntaxe simple et facile à mettre en place rapid
 PHP est un langage qui a fait ses preuves et est très bien rôdé aujourd'hui. Seulement les fondements du PHP datent d'il y a longtemps et son fonctionnement est adapté aux standards d'aujourd'hui mais pas forcément conçu pour le développement actuel. C'est pourquoi Node.js est préférable car il a été pensé pour le fonctionnement de nos machines actuelles.
 
 **Source :**
+* :https://www.youtube.com/watch?v=YB3-JCIYiUQ
 * :https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
 * :https://developer.mozilla.org/fr/docs/Learn/JavaScript/First_steps/What_is_JavaScript
+* :https://www.simform.com/blog/nodejs-vs-php/#:~:text=While%20PHP%20is%20a%20scripting,for%20an%20array%20of%20projects.
 
 
 2. Organisation du code

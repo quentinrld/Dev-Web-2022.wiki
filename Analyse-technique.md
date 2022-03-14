@@ -1,8 +1,8 @@
 # Architecture 
 
-[Schéma représentant l'architecture de l'application Web]
+![Schéma architecture](https://user-images.githubusercontent.com/94972132/158161385-08d4171b-d368-4924-a18f-9bf9925254f4.png)
 
-[Explication textuelle du schéma]
+Placeholder
 
 # Backend
 

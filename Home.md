@@ -53,7 +53,7 @@ En plus de ces réunions le groupe profite également des heures consacrées à 
 Git nous permet de push notre code afin de mettre à jour, progresser dans le projet ou même fixer des éventuels bugs.
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Notre gestionnaire de tâches est directement intégré dans notre GitHub. Dans l'onglet project, nous avons 
 
 ## Autres outils
 

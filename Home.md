@@ -53,7 +53,9 @@ En plus de ces réunions le groupe profite également des heures consacrées à 
 Git nous permet de push notre code afin de mettre à jour, progresser dans le projet ou même fixer des éventuels bugs.
 ## Gestionnaire de tâches
 
-Notre gestionnaire de tâches est directement intégré dans notre GitHub. Dans l'onglet project, nous avons 
+Notre gestionnaire de tâches est directement intégré dans notre GitHub. Dans l'onglet project, nous avons toutes nos user stories. Elles sont par défaut dans le backlog mais il y a d'autres colonnes dans lesquelles on peut déplacer les US (To do, In progress, coaching_done et Done).
+
+On peut également mettre différents labels dessus afin de mieux s'organiser. Par exemple si quelqu'un trouve un bug dans une US en cours, on peut y mettre le label bug afin d'informer ceux qui travaillent dessus.
 
 ## Autres outils
 

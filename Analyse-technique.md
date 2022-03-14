@@ -2,7 +2,13 @@
 
 ![Schéma architecture](https://user-images.githubusercontent.com/94972132/158161385-08d4171b-d368-4924-a18f-9bf9925254f4.png)
 
-Placeholder
+Notre architecture web est composée de deux parties principales: la partie Frontend qui se présente aux utilisateurs dans leur navigateur et la partie backend qui est sur un serveur.
+
+Dans le serveur il y aura la base de données des informations utilisateurs et les fichiers du site web, c'est à dire le code HTML, le code CSS, le Node.js et les images.
+
+Quand un utilisateur arrive sur le site web, tous les fichiers sont demandé par des requêtes serveurs et renvoyé sur le support que l'utilisateur utilise.
+
+Les utilisateurs n'ont pas un accès direct à la base de données sauf pour les super administrateurs qui eux ont accès à toutes les bases de données directement.
 
 # Backend
 

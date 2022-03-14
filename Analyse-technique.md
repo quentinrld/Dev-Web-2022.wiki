@@ -55,7 +55,7 @@ PHP est un langage qui a fait ses preuves et est très bien rôdé aujourd'hui. 
 
 3. Diagramme de classes UML
 
-https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/UML%20ASBL.jpg
+[Diagramme UML](https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/UML%20ASBL.jpg)
 
 4. Fonctionnement
 
@@ -74,7 +74,7 @@ Etant donné notre utilisation d'une base de donnée relationnelle pour pouvoir 
 
 2. Diagrammes
 
-https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/database%20asbl.jpg
+[diagramme database](https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/database%20asbl.jpg)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 

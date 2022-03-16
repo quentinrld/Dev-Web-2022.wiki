@@ -74,7 +74,7 @@ Etant donné notre utilisation d'une base de donnée relationnelle pour pouvoir 
 
 2. Diagrammes
 
-[diagramme database](https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/database%20asbl.jpg)
+[diagramme database](https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/image_2022-03-16_184819.png)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 

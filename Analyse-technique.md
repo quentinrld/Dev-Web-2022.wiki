@@ -75,7 +75,7 @@ Etant donné notre utilisation d'une base de donnée relationnelle pour pouvoir 
 2. Diagrammes
 
 [diagramme database](https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/image_2022-03-16_184819.png)
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+[Texte expliquant les diagrammes](https://github.com/quentinrld/Dev-Web-2022/blob/main/doc/explication%20DB.pdf)
 
 
 # Frontend 

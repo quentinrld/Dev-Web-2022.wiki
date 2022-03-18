@@ -70,7 +70,9 @@ PHP est un langage qui a fait ses preuves et est très bien rôdé aujourd'hui. 
 # Base de données : MySQL
 
 1. Justification du choix : 
-Etant donné notre utilisation d'une base de donnée relationnelle pour pouvoir relier les donnée utilisateur a leurs activités les base de donnée comme mongoDB ne fonctionne pas avec nos besoin 
+
+Pour notre projet, nous avons besoin d’une base de donnée relationnelle ce qui nous permet déjà d’exclure les bases NoSQL comme MongoDB, Apache Cassandra et Redis. Maintenant, comparons deux grosses bases de données SQL qui sont MariaDB et MySQL toute deux étant bien connue et développé par la même structure, MySQL est la plus utilisée des deux malgré certaines fonctionnalités payante, comparé a MariaDB qui a de nombreuses fonctionnalités gratuite supplémentaire grâce à sa grande communauté qui amène de nouvel possibilité. Dans notre projet, nous allons utiliser MySQL en nous laissant la possibilité de migré vers MariaDB ce qui est impossible dans l'autre sens.
+
 
 2. Diagrammes
 

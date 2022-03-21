@@ -82,11 +82,16 @@ Pour notre projet, nous avons besoin d’une base de donnée relationnelle ce qu
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+**[Vue.js]**
 
-1. Justification du choix du framework JS
+1. Justification du choix du framework JS:
+
+On a choisie vue parce que c'est un langage neuve qui monte fortement en popularité depuis les derniers temps et possible que d'ici quelques années il dépasse le react. Le langage est également pas produit par une grande entreprise du coup il à pas de mises à jour poussées constamment même si celles-ci ne sont pas toujours judicieuses.
+Vue est un bon framework qui permet de construire des petits modules facilement intégrables dans des sites ce qui pour notre projet est utile vu qu'il sera composé de beaucoup de petit modules intégré dans plusieurs pages différentes.
+Vue permet aussi de facilement adapter les affichages différents qui occurrent entre pc et Gsm, ce qui sera exploité dans notre site.
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+On emploie du scss ainsi que les différents elements vue qui permetent de styliser le site
 
 3. Organisation du code
 
@@ -95,7 +100,13 @@ Pour notre projet, nous avons besoin d’une base de donnée relationnelle ce qu
 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![navOpacite](https://user-images.githubusercontent.com/64025269/159253997-693a99a7-94bf-4cd2-b4ba-775d10b78cfb.PNG)
+![navScroll](https://user-images.githubusercontent.com/64025269/159254004-c981579f-a24d-44be-a588-40dc2e834799.PNG)
+![navGSMSideBar](https://user-images.githubusercontent.com/64025269/159254011-47b587ee-8966-4e35-820c-507971de9782.PNG)
+
+
 
 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+

@@ -51,7 +51,7 @@ PHP est un langage qui a fait ses preuves et est très bien rôdé aujourd'hui. 
 
 2. Organisation du code
 
-![Capture d’écran 2022-03-28 124219](https://user-images.githubusercontent.com/71373028/160381779-c004ef00-17d4-4ef9-b034-138d35af2190.jpg)
+![Capture d’écran 2022-03-28 124219](https://user-images.githubusercontent.com/71373028/160384819-3aa02d8d-60ac-4ad6-b3d0-7c6205b511a2.jpg)
 
 3. Diagramme de classes UML
 

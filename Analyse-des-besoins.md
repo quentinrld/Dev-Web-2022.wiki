@@ -44,8 +44,20 @@ Nous avons discuter avec le client de ses attentes et objectifs pour son site we
 
 [Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
 
+L'interface utilisateur de notre site va être conçu d'une navbar qui va permet à l'utilisateur de naviguer de manière simple et efficace à travers les différentes parties/pages du site. La navbar sera conçu de manière à être responsive par rapport à l'appareil depuis lequel le site est consulté. La navbar comportera soit des liens direct vers les pages en question ou des menus déroulants avec plus de possibilités de navigation si nécessaire. Dans le cas d'un site consulté sur pc le barre de navigation se situera au dessus du site et le suivra au fur et à mesure que l'utilisateur scroll, dans le cas d'une consultation sur Gsm la barre ne contiendra qu'un bouton à actionner pour afficher une navbar sur le coté de l'appareil avec encore une fois les menus déroulants si nécessaire ou des liens direct si ceux si seront suffisants. Les liens seront sous titres de pages en un ou deux mots affin de ne pas sur compliquer la recherche des informations, mais de les centraliser avec un concept. La transition entre affichage Gsm peut être affiché sur pc en descendant en dessous d'un certain nombre de pixels de largeur, pour éviter de casser le site avec une navbar Gsm sur un site pc ou celle-ci ne serait plus refermable, un system de fermeture automatique à été implémenté pour éviter que l'utilisateur se retrouve dans une situation ou le site serait cassé et qu'il doive le recharger pour corriger l'erreur.
+
+En ce qui concerne l'expérience utilisateur un certain nombre de transitions sur le site sont déja implémenté affin que l'utilisateur puisse voir que ces actions ont des effets et encore plus sont prévus. Pour le moment il y a des transitions sur la navbar celle-ci change de forme et de couleur une fois que l'utilisateur scroll à delà d'un certain point dans la page ainsi que une transition sur la couleur de l'élément de navbar sur lequel se situe le curseur de l'utilisateur, d'autres transitions sont implémenté sur Gsm la première est une rotation du logo qui permet l'ouverture de la navbar sur le coté du site. Une autre est un glissement de la navbar une fois que celle-ci est ouverte. D'autres transitions sont prévu d'être implémenté dans le futur comme un défilement d'éléments lors du scroll de l'utilisateur.
+
+
 2. Design 
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
+Le client n'a pas encore exprimé ses préférence en ce qui consiste aux visuel du site, il veut d'abord voir une première conception du site totalement prévu par nous, pour le moment seul un logo (provisoir, possible qu'il change sous peu) nous à été fourni. 
+
+le logo : 
+
+![logo_asbl](https://user-images.githubusercontent.com/64025269/160384802-dee7be35-3f62-4d97-adcc-2eb4dc646f25.jpg)
+
+Pour ce qui consiste de ce qu'on a prévu pour le site, nous employons une palette de couleurs neutre plus sombre vu qu'elle va faire ressortir plus le reste du site qui aurait des couleurs plus clairs principalement du bleu vu que celui-ci apparait dans le logo. Pour le moment on a pas défini de police à utiliser sur le site du coup on utilise une police arial standard qui est facilement lisible.
 

@@ -53,7 +53,7 @@ En ce qui concerne l'expérience utilisateur un certain nombre de transitions su
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
-Le client n'a pas encore exprimé ses préférence en ce qui consiste aux visuel du site, il veut d'abord voir une première conception du site totalement prévu par nous, pour le moment seul un logo (provisoir, possible qu'il change sous peu) nous à été fourni. 
+Le client n'a pas encore exprimé ses préférence en ce qui consiste des visuel du site, il veut d'abord voir une première conception du site totalement prévu par nous, pour le moment seul un logo (provisoire, possible qu'il change sous peu) nous à été fourni. Le client veux voir ce qu'on fait et garder ce qu'il aime bien avant de rajouter du sien.
 
 le logo : 
 

@@ -53,7 +53,7 @@ PHP est un langage qui a fait ses preuves et est très bien rôdé aujourd'hui. 
 
 ![Capture d’écran 2022-03-28 124219](https://user-images.githubusercontent.com/71373028/160384819-3aa02d8d-60ac-4ad6-b3d0-7c6205b511a2.jpg)
 
-'''
+```
 .
 ├── node_modules
 ├── package-lock.json
@@ -70,8 +70,7 @@ PHP est un langage qui a fait ses preuves et est très bien rôdé aujourd'hui. 
 │   ├── config
 │   └── index.js
 └── tests
-
-'''
+```
 
 3. Diagramme de classes UML
 

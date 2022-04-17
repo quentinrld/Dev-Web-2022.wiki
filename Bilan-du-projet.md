@@ -41,10 +41,10 @@ On se fixe aussi la priorité des objectifs en fonction de l'excel d'évaluation
 | Apprentissage |      6h   | 8h30       | 6 h | 9H30 |
 | Rédaction US  |      4h   | 5 h       | 3h30  | 5H |
 | Implem US     |      0h   | 0 h       |   0 h | 15H30 |
-| Tâche techn.  |      15h    | 20h30       |  4 h  | 0H |
+| Tâche techn.  |      15h    | 20h30       |  10 h  | 0H |
 | Wiki          |      5h   | 10h30         |  6 h  | 7H |
 | ...           |      ...   | ...        |    |     |
-| **Total**     |   **30h** |**130h**    |    |  **37H** |
+| **Total**     |   **30h** |**130h**    |   25h30 |  **37H** |
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 

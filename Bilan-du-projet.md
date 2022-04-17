@@ -36,13 +36,13 @@ On se fixe aussi la priorité des objectifs en fonction de l'excel d'évaluation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Antoine Geonet | Etudiant 2 | ...| 
+| Type de tâche | Antoine Geonet | Quentin Roeland | ...| 
 |---------------|------------|------------|----|
-| Apprentissage |      6h   | 35 h       |    |
-| Rédaction US  |      4h   | 10 h       |    |
-| Implem US     |      0h   | 20 h       |    |
-| Tâche techn.  |      15h    | 30 h       |    |
-| Wiki          |      5h   | 5h         |    |
+| Apprentissage |      6h   | 8h30       |    |
+| Rédaction US  |      4h   | 5 h       |    |
+| Implem US     |      0h   | 0 h       |    |
+| Tâche techn.  |      15h    | 20h30       |    |
+| Wiki          |      5h   | 10h30         |    |
 | ...           |      ...   | ...        |    |
 | **Total**     |   **30h** |**130h**    |    |
 

@@ -47,12 +47,14 @@ A chaque réunion nous faisons un compte rendu de ce que chacun à fait. Nous no
 * [Github]: Push notre code, rectification, annulation
 * [Clockify]: Gestionnaire de Temps
 * [Visual Studio]: Logiciel de coding 
-* [Discord]: Logiciel utilés lors des réunions 
+* [Discord]: Logiciel utilisé lors des réunions 
 * [Webstorm]: Logiciel de coding
 
 ## Git 
 
 Git nous permet de push notre code afin de mettre à jour, progresser dans le projet ou même fixer des éventuels bugs.
+Les push sur le git s'effectue suite à l'approuvassions du changement par tout les membres du groupe.
+
 ## Gestionnaire de tâches
 
 Notre gestionnaire de tâches est directement intégré dans notre GitHub. Dans l'onglet project, nous avons toutes nos user stories. Elles sont par défaut dans le backlog mais il y a d'autres colonnes dans lesquelles on peut déplacer les US (To do, In progress, coaching_done et Done).
@@ -62,3 +64,7 @@ On peut également mettre différents labels dessus afin de mieux s'organiser. P
 ## Autres outils
 
 [Quels autres outils ont été utilisés?  Pourquoi?]
+
+Draw.io logiciel en ligne servant à la créations de différents schémas, utilisé pour effectué l'arborescence de la DB et l'architecture des fichiers parmi d'autre.
+
+figma logiciel en ligne servant à la réalisation de maquetes, utilisé pour réaliser la maquette du site.

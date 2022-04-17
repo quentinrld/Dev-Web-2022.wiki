@@ -36,7 +36,7 @@ On se fixe aussi la priorité des objectifs en fonction de l'excel d'évaluation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Antoine Geonet | Quentin Roeland | ...| 
+| Type de tâche | Antoine Geonet | Quentin Roeland | Gaëtan Crabeels| 
 |---------------|------------|------------|----|
 | Apprentissage |      6h   | 8h30       | 6 h |
 | Rédaction US  |      4h   | 5 h       | 3h30  |

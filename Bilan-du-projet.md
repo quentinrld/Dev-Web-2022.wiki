@@ -7,17 +7,32 @@
 [Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
 
 
-
 # Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+
+* Aucun soucis avec les réunions hebdomadaires en distance
+* On essaie de bien se tenir à utiliser Clockify mais on oublie souvent
+* On se retrouve tant bien que mal pour travailler ensemble en parallèle de l'emploi du temps de tout le monde
+* Un début difficile car nous étions submergés d'informations mais on a su s'organiser au fur et à mesure
+
 ## Bilan de l'organisation du groupe
+
+On se retrouve en groupe sur discord chaque semaine à raison de 2 voir 3 heures. Parfois on se retrouve en vrai mais il est plus facile pour nous de communiquer en distance.
+
+Il arrive de travailler en binôme pour s'entraider.
 
 ## Bilan de l'utilisation de Git
 
+On push de temps à autre l'avancement de notre travail sur Github.
+
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-# Temps consacré au projet 
+On créé à chaque réunion les nouvelles tâches à faire, on se les assigne et on met à jours le kanban.
+
+On se fixe aussi la priorité des objectifs en fonction de l'excel d'évaluation.
+
+# Temps consacré au projet
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 

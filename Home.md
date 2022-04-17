@@ -19,7 +19,7 @@ Le client aimerait pouvoir aussi avoir un contrôle administratif sur ses cours,
 ## Technologies choisies
 
 * Backend : Javascript, node.js
-* Frontend : Vue, React
+* Frontend : Vue
 * Database : MySQL
 ## Site du projet
 

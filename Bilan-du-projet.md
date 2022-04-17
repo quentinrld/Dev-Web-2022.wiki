@@ -38,11 +38,11 @@ On se fixe aussi la priorité des objectifs en fonction de l'excel d'évaluation
 
 | Type de tâche | Antoine Geonet | Quentin Roeland | ...| 
 |---------------|------------|------------|----|
-| Apprentissage |      6h   | 8h30       |    |
-| Rédaction US  |      4h   | 5 h       |    |
-| Implem US     |      0h   | 0 h       |    |
-| Tâche techn.  |      15h    | 20h30       |    |
-| Wiki          |      5h   | 10h30         |    |
+| Apprentissage |      6h   | 8h30       | 6 h |
+| Rédaction US  |      4h   | 5 h       | 3h30 h |
+| Implem US     |      0h   | 0 h       |   0 h |
+| Tâche techn.  |      15h    | 20h30       |  4 h  |
+| Wiki          |      5h   | 10h30         |  6 h  |
 | ...           |      ...   | ...        |    |
 | **Total**     |   **30h** |**130h**    |    |
 

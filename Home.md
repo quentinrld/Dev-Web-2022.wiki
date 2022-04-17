@@ -38,7 +38,7 @@ Le client aimerait pouvoir aussi avoir un contrôle administratif sur ses cours,
 
 Notre groupe se réunit chaque semaine sur Discord, afin de convenir des tâches à effectuer, une révision de groupe des tâches déjà accomplies ainsi qu'une revue de nos objectifs.
 
-En plus de ces réunions le groupe profite également des heures consacrées à l'EPHEC pour discuter en face à face des éventuels problèmes et des solutions trouvées.
+En plus de ces réunions le groupe profite également du temps pendant les cours à l'EPHEC ainsi que des moments ou on se croise dans les couloirs pour discuter en face à face des éventuels problèmes et des solutions trouvées pour pouvoir par la suite travailler individuellement dessus depuis son domicile.
 
 A chaque réunion nous faisons un compte rendu de ce que chacun à fait. Nous nous répartissons les tâches de façon à rendre l'avancement plus efficace mais nous nous entraidons en travaillant en même temps sur une même tâche. On s'assigne également directement dans l'onglet project de Github les tâches afin d'avoir une façon visuelle de voir l'avancement des tâches.
 

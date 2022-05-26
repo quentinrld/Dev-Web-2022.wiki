@@ -63,8 +63,6 @@ On peut également mettre différents labels dessus afin de mieux s'organiser. P
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
-
 Draw.io logiciel en ligne servant à la créations de différents schémas, utilisé pour effectué l'arborescence de la DB et l'architecture des fichiers parmi d'autre.
 
 figma logiciel en ligne servant à la réalisation de maquetes, utilisé pour réaliser la maquette du site.

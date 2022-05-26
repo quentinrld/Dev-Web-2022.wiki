@@ -18,11 +18,12 @@
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan [Roeland Quentin]
 
-[Lien vers la description de l'US implémentée]
+[Lien vers la description de l'US implémentée](https://github.com/quentinrld/Dev-Web-2022/issues/14)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+Lors de l'implémentation de cette US qui consiste à récupérer les donnés essentielles des membres considérés comme administrateur dans l'ASBL, c'est à dire qu'ils sont au moins profs dans un domaine ou qu'ils organisent certaine activités, dans la base de donnés de celle-ci. J'ai tout d'abord du trouver un moyen de récupérer ces donnés dans la DB grâce à un SELECT. Quand, dans ma base de donné je récupérais ce que je voulais j'ai implémenter dans mon backend pour récupérer en JSON. De ce JSON j'ai créer un tableau qui boucle sur tout les éléments sélectionné pour avoir un tableau complet. Dans les données récupérer il y a les adresses mail des responsables qui sont écrites de façon a ce que lors du clic sur celle-ci, l'application mail s'ouvre directement.   
+Enfin, j'ai commencer à implémenter un moyen de faire une recherche dans cette liste, malheureusement je ne suis pas arriver au terme de l'implémentation.
 
 ## Bilan [nom étud. 2]
 

@@ -14,6 +14,9 @@
 
 ## Bugs résiduels / dette technique
 
+- l'accès aux donnés de son compte lorsqu'on est connecter : difficulté a récupérer uniquement les donnés de l'utilisateur loguer
+- modification directement sur le site : même problème que de savoir qui modifie ses donnés
+
 [Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
 
 # Bilan des implémentations individuelles d'US

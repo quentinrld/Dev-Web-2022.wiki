@@ -51,13 +51,13 @@ On se fixe aussi la priorité des objectifs en fonction de l'Excel d'évaluation
 
 | Type de tâche | Antoine Geonet | Quentin Roeland | Gaëtan Crabeels| Dziemianko Sebastian |
 |---------------|------------|------------|----|------------|
-| Apprentissage |      15h   | 8h30       | 6 h | 19H30 |
+| Apprentissage |      15h   | 11h30       | 6 h | 19H30 |
 | Rédaction US  |      6h   | 5 h       | 3h30  | 5H |
-| Implem US     |      6h   | 0 h       |   0 h | 10H30 |
-| Tâche techn.  |      35h    | 20h30       |  10 h  | 13H |
-| Wiki          |      10h   | 10h30         |  6 h  | 10H |
-| reunions      |      11h   | ...        |    |  11H   |
-| **Total**     |   **83h** |**44h30**    |   **25h30** |  **59H** |
+| Implem US     |      6h   | 20 h       |   0 h | 10H30 |
+| Tâche techn.  |      35h    | 30h30       |  10 h  | 13H |
+| Wiki          |      10h   | 14h30         |  6 h  | 10H |
+| reunions      |      11h   | 11h        |    |  11H   |
+| **Total**     |   **83h** |**92h30**    |   **25h30** |  **59H** |
 
 Suite à un nombre important d'oublis de démarrage du gestionnaire de temps il n'est pas précis et nous ne pouvons pas dire est ce que le travail entre tout le monde était équilibré vu que nous ne possédions pas toutes les données de chaque un et les données introduites par après dans le clockify ne sont pas exactement précises.
 

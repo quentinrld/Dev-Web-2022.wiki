@@ -30,7 +30,7 @@ Enfin, j'ai commencer à implémenter un moyen de faire une recherche dans cette
 
 ## Bilan [Geonet Antoine]
 
-[Lien vers la description de l'US implémentée](https://github.com/quentinrld/Dev-Web-2022/issues/14)
+[Lien vers la description de l'US implémentée](https://github.com/quentinrld/Dev-Web-2022/issues/13)
 
 Cette US consiste à afficher toutes les activités proposées par l'asbl. 
 

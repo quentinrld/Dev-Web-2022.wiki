@@ -3,9 +3,9 @@
 ## Biens à protéger
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+- Le code : Pour éviter que des personnes sans privilèges puissent accéder aux zones administrateurs et leurs fonctionnalités, il est également essentiel que le code soit sécurisés afin que des personnes malintentionnées puissent faire planter le site en injectant du code vérolés
+- la DB : Pour des aspects de confidentialité, il est important que seul le personnel puisse avoir accès aux informations sensibles de la clientèle pour éviter toutes fuites mais également toutes reventes illégales de ces mêmes informations
+- et le serveur : Pour l'intégrité du site, si le serveur se voyait détourné, le site planterait et s'en suiverait une indisponibilité des clients à regarder les différentes informations proposées au sujet de leur activité.
 
 ## Risques
 

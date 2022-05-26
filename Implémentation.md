@@ -56,8 +56,8 @@ Nous avions au début voulu avoir le même package.json pour à la fois l'api et
 
 - l'accès aux donnés de son compte lorsqu'on est connecter : difficulté a récupérer uniquement les donnés de l'utilisateur loguer
 - modification directement sur le site : même problème que de savoir qui modifie ses donnés
-
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+- toutes les routes ne sont pas utilisés même si déjà en place dans l'api
+- il n'y pas de système de session par utilisateur mis en place pour notamment garder en mémoire sur le navigateur les données de connexion
 
 # Bilan des implémentations individuelles d'US
 

@@ -6,9 +6,9 @@ Malheureusement nous ne sommes pas arrivé au bout du projet. Nous avons démarr
 
 La seul étape réellement fini dans le projet est la base de données, le reste est fort en retard que ce soit le frontend avec son manque de stylisation ou d'éléments ou le backend avec un nombre important de user stories qui n'ont pas été implémenté, nous avions visé trop haut et rédigé trop de fonctionnalités pour le site et nous nous sommes rendu compte trop tard que le travail serait irréalisable, surtout que nous avions pas pris en compte les imprévus de chaque un qui nous empêcherait de progresser. Nous sommes également en manque des tests et de sécurisation du site.
 
-Le client s'est montré très compréhensif envers le résultat final et nous à avoué qu'il pensait qu'on allait pas finir le travail à temps vu toutes les fonctionnalités qu'on lui avait proposé au début du projet, mais nous l'a pas communiqué avant pour qu'on puisse arriver à cette conclusion par nous même et qu'on utilise cette opportunité pour apprendre de nos erreurs.
+Le client s'est montré très compréhensif envers le résultat final. Il nous a avoué qu'il ne pensait pas qu'on allait finir le travail à temps vu toutes les fonctionnalités qu'on lui avait proposé au début du projet.
 
-Pour notre part nous sommes fortement déçu de notre prestation sur ce projet, ou plutôt du manque de celle-ci. Comme dit nous avions démarré fort motivé pour arriver à bout de ce projet mais les choses ne se sont pas exactement déroulé comme nous l'aurions voulu.
+Pour notre part nous sommes fortement déçu de notre prestation sur ce projet. Comme dit nous avons démarré fort motivé pour arriver à bout de ce projet mais les choses ne se sont pas exactement déroulées comme nous l'aurions voulu.
 
 ## Points fort du projet
 

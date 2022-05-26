@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-GEONET Antoine | he202020 | https://github.com/quentinrld/Dev-Web-2022/issues/9 | [Lien US] 
+GEONET Antoine | he202020 | https://github.com/quentinrld/Dev-Web-2022/issues/9 | https://github.com/quentinrld/Dev-Web-2022/issues/13
 Crabeels Gaëtan | HE201782 | https://github.com/quentinrld/Dev-Web-2022/issues/7 | https://github.com/quentinrld/Dev-Web-2022/issues/7
 Dziemianko Sebastian | HE201808 | https://github.com/quentinrld/Dev-Web-2022/issues/2 | [Lien US] 
 Roeland Quentin | HE202019 | https://github.com/quentinrld/Dev-Web-2022/issues/6 | https://github.com/quentinrld/Dev-Web-2022/issues/14 

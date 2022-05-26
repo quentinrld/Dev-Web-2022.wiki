@@ -14,6 +14,7 @@ Pour notre part nous sommes fortement déçu de notre prestation sur ce projet, 
 
 [Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
 
+Comme notre projet n'est pas fini il est difficile de trouver des points forts dedans. Mais le plus fort serait surement la vitesse du site. Comme il emploie le vue-router et précharge l'entièreté du site à son lancement la navigation dans le site est très rapide vu qu'elle ne demande pas de temps de chargement entre chaque page.
 
 # Collaboration
 

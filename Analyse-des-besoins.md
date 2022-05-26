@@ -33,9 +33,9 @@ Nous avons discuter avec le client de ses attentes et objectifs pour son site we
 |  15/02       |  présentation du projet |  client content de l'idée du projet |
 |  28/02       |  présentation des premier plan |  globalement satisfait, apporte son avis |
 |  20/03       |  présentation des première fonction (console) et db | un peu perdu avec ca mais aime ce qu'il voit |
-|  12/04       |              |           |
-|  30/04       |   |    |
-|  21/04       |  |  |
+|  12/04       |  présentation de la maquette  |  ajustement avec le client |
+|  30/04       |  présentation du début site sur base de la maquette  |  satisfais du travail effectuer jusque la  |
+|  21/05       |  présentation des derniers avancement | globalement contant de ce qui a été mis en place même si le projet n'a pas su être mener a son terme   |
 
 
 

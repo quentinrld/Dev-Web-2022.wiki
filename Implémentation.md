@@ -6,7 +6,45 @@
 
 ## Historique des fonctionnalités
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+### 21 mars
+
+Première version du backend
+
+### 28 mars
+
+Première version du frontend
+
+### 3 avril
+
+Organisation du squelette du backend
+
+### 14 avril
+
+Ajout des premières routes dans l'api
+
+### 8 mai
+
+Deuxième version du frontend
+
+### 20 mai
+
+Première fonctionnalité du site en place (du frontend par l'api vers la db)
+
+### 21 mai
+
+Ajout des routes '/users' de l'api
+
+### 22 mai
+
+Finalisation des routes '/users' et '/activities' de l'api
+
+### 24 mai
+
+Ajout d'une première version d'un système de création de compte et de login
+
+### 26 mai
+
+Mise en forme basique des pages
 
 ## Historique de conception
 

@@ -1,6 +1,8 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+Nous avons essayé de garder une structure classique pour l'organisation d'un site web comme le nôtre. 
+
+Les différentes fonctionnalités sont généralement codés dans des fichiers différents afin de voir plus clair dans le projet et de ne pas avoir un fichier avec beaucoup de lignes de code.
 
 # Bilan global de la réalisation
 
@@ -48,7 +50,7 @@ Mise en forme basique des pages
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+Nous avions au début voulu avoir le même package.json pour à la fois l'api et le frontend. Après réflexion nous avons plutôt opté pour séparer les package pour le frontend et le backend respectivement.
 
 ## Bugs résiduels / dette technique
 

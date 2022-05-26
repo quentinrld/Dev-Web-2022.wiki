@@ -31,8 +31,11 @@ Nous avons discuter avec le client de ses attentes et objectifs pour son site we
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |  15/02       |  présentation du projet |  client content de l'idée du projet |
-|              |                       |                    |
-|              |                       |                    |
+|  28/02       |  présentation des premier plan |  globalement satisfait, apporte son avis |
+|  20/03       |  présentation des première fonction (console) et db | un peu perdu avec ca mais aime ce qu'il voit |
+|  12/04       |              |           |
+|  30/04       |   |    |
+|  21/04       |  |  |
 
 
 

@@ -103,29 +103,38 @@ Pour notre projet, nous avons besoin d’une base de donnée relationnelle ce qu
 
 **[Vue.js]**
 
-1. Justification du choix du framework JS:
+1. Justification du choix du Framework JS:
 
 On a choisie vue parce que c'est un langage neuve qui monte fortement en popularité depuis les derniers temps et possible que d'ici quelques années il dépasse le react. Le langage est également pas produit par une grande entreprise du coup il à pas de mises à jour poussées constamment même si celles-ci ne sont pas toujours judicieuses.
-Vue est un bon framework qui permet de construire des petits modules facilement intégrables dans des sites ce qui pour notre projet est utile vu qu'il sera composé de beaucoup de petit modules intégré dans plusieurs pages différentes.
+Vue est un bon Framework qui permet de construire des petits modules facilement intégrables dans des sites ce qui pour notre projet est utile vu qu'il sera composé de beaucoup de petit modules intégré dans plusieurs pages différentes.
 Vue permet aussi de facilement adapter les affichages différents qui occurrent entre pc et Gsm, ce qui sera exploité dans notre site.
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
-On emploie du scss ainsi que les différents elements vue qui permetent de styliser le site
+2. Justification du choix pour la mise en œuvre du CSS (Framework?)
+On emploie du scss ainsi que les différents éléments vue qui permettent de styliser le site ainsi que les éléments de style intégré dans vue. Nous n'employons pas de Framework css parce que nous ne trouvons pas que c'est nécessaire, vue que notre site à un look simple.
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+La présentation de la gestion du code source se trouve au dessus avec la gestion du code backend.
 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+
 ![navOpacite](https://user-images.githubusercontent.com/64025269/159253997-693a99a7-94bf-4cd2-b4ba-775d10b78cfb.PNG)
 ![navScroll](https://user-images.githubusercontent.com/64025269/159254004-c981579f-a24d-44be-a588-40dc2e834799.PNG)
 ![navGSMSideBar](https://user-images.githubusercontent.com/64025269/159254011-47b587ee-8966-4e35-820c-507971de9782.PNG)
-
-
+![Capture_decran_2022-05-26_191731](https://user-images.githubusercontent.com/64025269/170542160-cbe2f7c2-e50d-4476-9027-d4876e5177dc.jpg)
+![Capture_decran_2022-05-26_191822](https://user-images.githubusercontent.com/64025269/170542171-51bdd059-5d0b-43da-b3a6-5501c4287727.jpg)
+![Capture_decran_2022-05-26_191844](https://user-images.githubusercontent.com/64025269/170542184-8b385888-8bd2-4d17-997e-391a39772a8a.jpg)
+![Capture_decran_2022-05-26_191915](https://user-images.githubusercontent.com/64025269/170542187-00d9b177-104f-427a-a373-dabd6f2d4fef.jpg)
 
 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+
+La site fonctionne sur base de "views" qui sont des éléments appartenant à vue, plus précisément au vue-router. Ces différents views sont les pages composants le site. Elles sont toutes appelé lors du premier appel du site et chargé à ce moment la, cela permet à une navigation rapide entre les différentes parties du site. L'utilisateur peut naviguer entre les différentes pages du site grâce à la navbar se situant en haut du site ou sur le cote après déploiement en actionnant l'hamburger au dessus du site si il navigue depuis un Gsm.
+
+Il y a également des boutons intégré dans les pages qui permettent de naviguer plus loin dans le site depuis une page plus générale qui est composé de plusieurs éléments. La navigation est identique que celle de la navbar à travers le vue-router. En principe l'utilisateur ne devrait pas avoir besoin de plus de 3 clics pour atteindre la destination qu'il désire.
+
+Les donnes de la base de données sont affiché sur la page à son démarrage. En effet pour la majorité des données à afficher sur la page ce sont des données générales qui sont invariables sauf si le responsable du site désire les changer. Les seules données dépendantes de l'utilisateur est la création de son compte et son identification sur le site. Dans quel cas lors de la création du site il envoye ses données dans la DB en actionant le bouton de création de compte.
+
 

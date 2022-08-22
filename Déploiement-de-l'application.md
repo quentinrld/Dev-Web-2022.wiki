@@ -16,3 +16,5 @@ Pour la partie frontend :
 Pour la partie backend :  
  - Dans le dossier backend-api, créer l'image du programme grâce au Dockerfile `docker build . -t backend-image`
  - Exécuter l'image créé avant en reliant les différent port `docker run --name LesExtraimes -p 3000:3000/tcp -d backend-image`
+
+Pour consulter le site : http://20.108.21.225:8080
